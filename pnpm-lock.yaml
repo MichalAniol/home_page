@@ -58,8 +58,8 @@ importers:
         specifier: ^6.2.0
         version: 6.3.1(typescript@6.0.3)
       ws:
-        specifier: ^8.17.1
-        version: 8.21.0
+        specifier: ^8.23.0
+        version: 8.23.0
 
 packages:
 
@@ -1420,8 +1420,8 @@ packages:
     engines: {node: '>= 8'}
     hasBin: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3023,6 +3023,6 @@ snapshots:
     dependencies:
       isexe: 2.0.0
 
-  ws@8.21.0: {}
+  ws@8.23.0: {}
 
   xtend@4.0.2: {}
